@@ -1,8 +1,10 @@
 version: 2
+
 sources:
   - name: demo
     database: demo
     schema: demo_schema
-    tables: 
+    tables:
       - name: bike
+        identifier: BIKE_2023
       - name: weather
